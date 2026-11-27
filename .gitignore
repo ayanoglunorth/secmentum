@@ -1,0 +1,18 @@
+node_modules/
+.playwright-cli/
+.env*
+!.env.example
+*.mbox
+uploads/tmp/*
+!uploads/tmp/.gitkeep
+npm-debug.log*
+
+# local assistant files
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
+.codex/
+.impeccable/
+.taste-skill/
